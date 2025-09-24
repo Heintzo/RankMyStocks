@@ -9,7 +9,6 @@ def get_stock_info(ticker):
     stock_info = {
         "name": stocks.get_company_name(ticker),
         "price": stocks.get_stock_price(ticker),
-        "volume": stocks.get_stock_volume(ticker),
         "pe_ratio": stocks.get_price_earnings_ratio(ticker),
         "market_cap": stocks.get_market_cap(ticker),
         "dividend_yield": stocks.get_dividend_yield(ticker),

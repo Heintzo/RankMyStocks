@@ -32,7 +32,6 @@ def get_stock_price(ticker):
         print("Error retrieving stock price for ticker:", ticker)
         return None
 
-def get_stock_volume(ticker):
     fucntion = "TIME_SERIES_DAILY"
     url = f"https://www.alphavantage.co/query?function={fucntion}&symbol={ticker}&apikey=JM50934LGM543DE7"
     response = requests.get(url)
@@ -120,5 +119,5 @@ def get_overview(ticker):
         return None
 
 
-
+print(get_stock_price("AAPL"))
 
